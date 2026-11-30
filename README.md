@@ -50,7 +50,7 @@ backend-ta/
 
 ### ERD
 
-![ERD TaniApp](docs/erd.png)
+![ERD TaniApp](erd.png)
 
 Ringkasan relasi:
 - Satu **User** dapat memiliki banyak **Data_Kebun** (1 : M).
